@@ -1,0 +1,2 @@
+# Farruxbek-
+Saminov
